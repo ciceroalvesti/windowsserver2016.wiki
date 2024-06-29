@@ -35,7 +35,50 @@ Agora "Install".
 
 ![Tela 5 0 - AD - tela 9](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/2880e4c4-5d3d-4ca8-9606-22867a7dcaf3)
 
-Aguarde a instalação, ao finalizar, clique em "Promote this server to a domain controller".
+Aguarde a instalação concluir, ao finalizar, clique em "Promote this server to a domain controller".
+
+![Tela 5 0 - AD - tela 10](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/353e4d5a-b43d-4e8c-aa38-75a2564d3cf7)
+
+Em "Deployment Configuration", clique em "Add a new forest", acrescente um root domain name e clique em Next
+
+![Tela 5 0 - AD - tela 11](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/41247dac-0536-4eac-b48d-15587f25bcea)
+
+Em "Domain Controller Options" crie uma senha em "Password:" e a repita em "Confirm password:", depois clique em "Next >".
+![Tela 5 0 - AD - tela 12](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/3d50ee5f-b6f0-4a1a-9238-cef1022e43f3)
+
+"Next >" novamente na próxima tela(DNS OPTIONS) e nas outras duas também.
+Next também na tela de Review Options
+Aguarde o término da checagem na tela de PreRequisites Check 
+E clique em "Install".
+
+![Tela 5 0 - AD - tela 13](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/4bedf3e7-9030-46a0-966c-f7c58a6c9abd)
+
+Aguarde a instalação.
+
+![Tela 5 0 - AD - tela 14](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/caf7ea14-58a5-4a04-9b77-25a5281a7509)
+
+Após o término da instalação e clicar em "Close", espere a máquina reiniciar.
+Após reiniciar o AD DS estará instalado.
+
+## Configuração do Active Directory (AD DC)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
