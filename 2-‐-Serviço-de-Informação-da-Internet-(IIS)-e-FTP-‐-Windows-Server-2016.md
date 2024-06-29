@@ -22,6 +22,28 @@ Na quarta tela vamos marcar "Web Server (IIS)", em seguida vamos clicar em "Add 
 
 ![Tela 2 2 - IIS e FTP - tela 6](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/a0e5e00d-03c9-4ac2-8c7d-8674b70952e5)
 
+Na quinta e sexta tela vamos clicar em "Next".
+
+![Tela 2 2 - IIS e FTP - tela 7](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/9ef87e3e-6591-4acd-8c49-9908df4d37e5)
+
+![Tela 2 2 - IIS e FTP - tela 8](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/0e9e4ca7-d48e-40c5-8bbc-7c8e2099530b)
+
+Na sétima tela:
+
+![Tela 2 2 - IIS e FTP - tela 9](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/9337d9d4-82e8-4d1c-98a6-2c6d22684334)
+
+![Tela 2 2 - IIS e FTP - tela 10](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/41412916-942c-4c30-8f46-39521b1d63cc)
+
+vamos selecionar essas opções:
+
+![image](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/1a94efd9-129d-415b-acbb-e5dcf3d3241c)
+![image](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/ae5f9ffc-d858-41c1-8a00-b3fdcfa117d8)
+![image](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/3b80e096-f983-4ace-97b0-3ef3e1e40105)
+![image](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/b30ae738-c011-4adc-ab4e-94987868465a)
+![image](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/9405e794-7e99-4472-a136-105728e6c800)
+![image](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/ccf10677-a852-48ae-a2be-6985dec70e75)
 
 
-[:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/windowsserver2016/wiki/2-%E2%80%90-Servi%C3%A7o-de-Informa%C3%A7%C3%A3o-da-Internet-%28IIS%29-e-FTP-%E2%80%90-Windows-Server-2016/_edit#instala%C3%A7%C3%A3o-do-servi%C3%A7o-de-informa%C3%A7%C3%A3o-da-internet-iis-e-ftp)
+
+
+[:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/windowsserver2016/wiki/2-%E2%80%90-Servi%C3%A7o-de-Informa%C3%A7%C3%A3o-da-Internet-(IIS)-e-FTP-%E2%80%90-Windows-Server-2016#instala%C3%A7%C3%A3o-do-servi%C3%A7o-de-informa%C3%A7%C3%A3o-da-internet-iis-e-ftp)
