@@ -44,6 +44,9 @@ vamos selecionar essas opções:
 ![image](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/ccf10677-a852-48ae-a2be-6985dec70e75)
 
 
+Em seguida, vamos clicar em "Next".
+
+
 
 
 [:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/windowsserver2016/wiki/2-%E2%80%90-Servi%C3%A7o-de-Informa%C3%A7%C3%A3o-da-Internet-(IIS)-e-FTP-%E2%80%90-Windows-Server-2016#instala%C3%A7%C3%A3o-do-servi%C3%A7o-de-informa%C3%A7%C3%A3o-da-internet-iis-e-ftp)
