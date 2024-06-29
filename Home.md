@@ -13,3 +13,6 @@ Esse repositório tem como objetivo documentar as etapas de criação do Servido
 ## Download da ISO
 
 Clique e faça [Download](https://www.microsoft.com/pt-br/evalcenter/download-windows-server-2016) da ISO, Escolha o idioma de sua preferência.
+
+
+https://github.com/ciceroalvesti/windowsserver2016/wiki/3-%E2%80%90-Impress%C3%A3o-%E2%80%90-Windows-Server-2016#instala%C3%A7%C3%A3o-do-servi%C3%A7o-de-impress%C3%A3o
