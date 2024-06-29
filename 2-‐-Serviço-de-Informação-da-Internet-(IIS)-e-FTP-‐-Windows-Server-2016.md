@@ -43,8 +43,51 @@ vamos selecionar essas opções:
 ![image](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/9405e794-7e99-4472-a136-105728e6c800)
 ![image](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/ccf10677-a852-48ae-a2be-6985dec70e75)
 
-
 Em seguida, vamos clicar em "Next".
+
+![Tela 2 2 - IIS e FTP - tela 11](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/53c82980-f8d8-4a91-985b-c51a5d65143d)
+
+Na oitava tela, clique em "Install".
+
+![Tela 2 2 - IIS e FTP - tela 12](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/f83596aa-421a-455e-91cb-d6f540495456)
+
+Aguarde o fim da instalação na tela "Results":
+
+![Tela 2 2 - IIS e FTP - tela 13](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/618bb25e-a7f7-497b-87e2-62f7b68084cb)
+
+Após terminar a instalação, click em "Close".
+
+![Tela 2 2 - IIS e FTP - tela 14](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/dba5f9f9-ef6b-4230-a360-162e6e8d9961)
+
+Para saber se o serviço está funcionando, vamos abrir o "Internet Explorer", digitar na URL o IP definido anteriormente e apertar "Enter" no teclado.
+![Tela 2 2 - IIS e FTP - tela 15](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/326f91cc-720b-460c-9bdd-9ecea0ca721a)
+
+# Configuração do Serviço de Informação da Internet (IIS) e FTP
+Na tela inicial do Server Manager, click em "Tools" --> Internet Information Services (IIS) Manager.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
