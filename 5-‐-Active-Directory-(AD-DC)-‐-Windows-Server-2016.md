@@ -153,47 +153,10 @@ Pronto, podemos notar que a função foi habilitada.
 ![Tela 5 0 - AD - tela 35](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/e08ae7b8-479f-4c91-9688-65a8453f6b18)
 
 
-[:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/windowsserver2016/wiki/1.0-%E2%80%90-Instala%C3%A7%C3%A3o-e-Primeiros-Passos-%E2%80%90-Windows-Server-2016#cria%C3%A7%C3%A3o-da-m%C3%A1quina-virtual)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 [:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/windowsserver2016/wiki/5-%E2%80%90-Active-Directory-(AD-DC)-%E2%80%90-Windows-Server-2016#instala%C3%A7%C3%A3o-do-active-directory-ad-dc)
+
+
+
+
 
 
