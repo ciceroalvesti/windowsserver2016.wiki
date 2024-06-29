@@ -39,7 +39,7 @@ Ao terminar, clique em "Close". E você será redirecionado para o "Dashboard" c
 
 ![Tela 3 0 - Impressao - tela 11](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/9034c3fc-e995-4d5a-bfd7-ec8c19cbebf9)
 
-# Configuração do Serviço de Impressão
+## Configuração do Serviço de Impressão
 Para adicionar-mos uma impressora, primeiro temos que ir no "Server Manager" clicar em "Tools" --> "Print Management".
 
 ![Tela 3 0 - Impressao - tela 12](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/2c02f38a-0d50-424c-914c-9d81683c9c7d)
