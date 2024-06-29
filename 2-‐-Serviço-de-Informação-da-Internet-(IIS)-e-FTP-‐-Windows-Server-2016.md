@@ -26,4 +26,4 @@ Na quarta tela vamos marcar "Web Server (IIS)", em seguida vamos clicar em "Add 
 
 
 
-[:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/windowsserver2016/wiki/_new#instala%C3%A7%C3%A3o-do-servi%C3%A7o-de-informa%C3%A7%C3%A3o-da-internet-iis-e-ftp)
+[:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/windowsserver2016/wiki/2-%E2%80%90-Servi%C3%A7o-de-Informa%C3%A7%C3%A3o-da-Internet-(IIS)-e-FTP-%E2%80%90-Windows-Server-2016#instala%C3%A7%C3%A3o-do-servi%C3%A7o-de-informa%C3%A7%C3%A3o-da-internet-iis-e-ftp)
