@@ -65,6 +65,93 @@ Para saber se o serviço está funcionando, vamos abrir o "Internet Explorer", d
 # Configuração do Serviço de Informação da Internet (IIS) e FTP
 Na tela inicial do Server Manager, click em "Tools" --> Internet Information Services (IIS) Manager.
 
+![Tela 2 2 - IIS e FTP - tela 16](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/56ad9ac6-530c-4a26-b0d4-1eb6e360b502)
+
+Após isso, vamos expandir as opções do servidor clicando no simbolo ">" do lado do nome do mesmo.
+
+![Tela 2 2 - IIS e FTP - tela 17](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/bc5cbe83-12fc-459b-bcb8-bfdf49a83860)
+
+E com isso temos acesso aos serviços logo abaixo de "SERVERIFMA Home".
+
+![Tela 2 2 - IIS e FTP - tela 18](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/cc60527c-28a6-4003-9657-2da6f5587b9c)
+
+Em Sites podemos adicionar um site clicando em "Sites" --> "Add Website..." e preenchendo o que se pede.
+
+![Tela 2 2 - IIS e FTP - tela 19](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/063d2d14-c3dc-4f49-87e8-96f197b7b27c)
+![Tela 2 2 - IIS e FTP - tela 20](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/0aeb3fc4-0e3d-4254-a174-874c155dc003)
+
+
+Também podemos adicionar o FTP Site clicando em "Add FTP Site...".
+![Tela 2 2 - IIS e FTP - tela 21](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/297aed65-e887-4d2a-8726-28a9a551ef19)
+![Tela 2 2 - IIS e FTP - tela 23](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/4e397d84-9a02-406b-ba4d-9cd195a8be09)
+
+Após clicar em "Ok", clicaremos em "Next".
+
+![Tela 2 2 - IIS e FTP - tela 24](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/a19d7e89-35e6-450d-b9bf-22f5fc5272d3)
+
+Na janela seguinte em "SSL" vamos marcar "No SSL", pois não temos um certificado, e clicar em "Next".
+
+![Tela 2 2 - IIS e FTP - tela 25](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/a780ef8b-d7f5-4ca7-a019-4a5789418394)
+
+Na janela "Authentication and Authorization Information" vamos fazer o seguinte:
+
+Em "Authentication" marcaremos as duas opções.
+
+Selecionaremos "All users" em "Authorization".
+
+Em "Permissions" marcaremos as duas opções.
+
+e, por fim, clicar em "Finish".
+
+![Tela 2 2 - IIS e FTP - tela 26](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/5babc1a7-2e0c-4e5e-9b39-ae3a52b3fb77)
+
+Podemos configurar o "FTP Authorization Rules" clique no mesmo em "SERVERIFMA Home".
+
+![Tela 2 2 - IIS e FTP - tela 27](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/a21e8017-bbd2-42b7-b4f1-53948e6ccc56)
+
+Em seguida, você pode clicar em "Add Allow Rule..." para configurar as regras de permissão.
+
+![Tela 2 2 - IIS e FTP - tela 28](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/830332d9-817b-45c3-8b48-dc8d78f47682)
+
+![Tela 2 2 - IIS e FTP - tela 29](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/e4f33327-8bab-4a68-b9d6-d8e4fd17b987)
+
+ou clicar em "Add Deny Rule..." para configurar as regras de negação.
+
+![Tela 2 2 - IIS e FTP - tela 30](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/011a0def-8e5e-4fea-97a9-5ee9cbc9d0e4)
+
+![Tela 2 2 - IIS e FTP - tela 31](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/b30ca6bd-4c2f-4876-a003-df131355aae0)
+
+Também podemos configurar o "IP Address and Domain Restrictions" clique no mesmo em "SERVERIFMA Home".
+
+![Tela 2 2 - IIS e FTP - tela 32](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/dd8ee4ce-99ae-4a07-81f9-da4d50c20755)
+
+Em seguida, você pode clicar em "Add Allow Entry..." para configurar as regras de permissão de IP.
+![Tela 2 2 - IIS e FTP - tela 33](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/7b812919-9d9c-48df-9f5e-dba2288a3d21)
+
+![Tela 2 2 - IIS e FTP - tela 34](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/87860811-dcce-4473-bba6-71b9daeff7fb)
+
+ou clicar em "Add Deny Entry..." para configurar as regras de bloqueio de IP.
+
+![Tela 2 2 - IIS e FTP - tela 35](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/68f4d9ee-ab91-4a5b-bf5e-0425315296b4)
+![Tela 2 2 - IIS e FTP - tela 36](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/68a6fd1c-8b97-46c1-a5c0-766b75c5f931)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
