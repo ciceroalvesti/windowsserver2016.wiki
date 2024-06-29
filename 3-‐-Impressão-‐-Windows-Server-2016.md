@@ -71,7 +71,7 @@ E, por fim, podemos observar a impressora instalada.
 ![Tela 3 0 - Impressao - tela 19](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/70ae1fc1-2d8b-49fa-9ad5-b9a7bfb34f10)
 
 
-[:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/windowsserver2016/wiki/1.0-%E2%80%90-Instala%C3%A7%C3%A3o-e-Primeiros-Passos-%E2%80%90-Windows-Server-2016#cria%C3%A7%C3%A3o-da-m%C3%A1quina-virtual)
+[:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/windowsserver2016/wiki/3-%E2%80%90-Impress%C3%A3o-%E2%80%90-Windows-Server-2016#instala%C3%A7%C3%A3o-do-servi%C3%A7o-de-impress%C3%A3o)
 
 
 
