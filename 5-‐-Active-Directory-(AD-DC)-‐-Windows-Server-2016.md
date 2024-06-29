@@ -74,20 +74,6 @@ Após reiniciar o AD DS estará instalado.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-[:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/windowsserver2016/wiki/1.0-%E2%80%90-Instala%C3%A7%C3%A3o-e-Primeiros-Passos-%E2%80%90-Windows-Server-2016#cria%C3%A7%C3%A3o-da-m%C3%A1quina-virtual)
+[:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/windowsserver2016/wiki/5-%E2%80%90-Active-Directory-(AD-DC)-%E2%80%90-Windows-Server-2016#instala%C3%A7%C3%A3o-do-active-directory-ad-dc)
 
 
