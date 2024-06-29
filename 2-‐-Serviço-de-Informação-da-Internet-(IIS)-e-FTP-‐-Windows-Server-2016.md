@@ -16,6 +16,12 @@ Na terceira tela vamos deixar o servidor que já está selecionado e clicar em "
 
 ![Tela 2 2 - IIS e FTP - tela 4](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/4960d0e7-d3d9-4e66-b542-0bdef763482c)
 
+Na quarta tela vamos marcar "Web Server (IIS)", em seguida vamos clicar em "Add Feratures" e clicar em "Next".
+
+![Tela 2 2 - IIS e FTP - tela 5](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/6918674c-a3b3-4dbc-a5f7-1ee4f638d1b9)
+
+![Tela 2 2 - IIS e FTP - tela 6](https://github.com/ciceroalvesti/windowsserver2016/assets/168804912/a0e5e00d-03c9-4ac2-8c7d-8674b70952e5)
+
 
 
 
